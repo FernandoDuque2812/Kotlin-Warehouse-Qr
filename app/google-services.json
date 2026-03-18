@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "831204462064",
+    "project_id": "tfc-productos",
+    "storage_bucket": "tfc-productos.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831204462064:android:2a1d80487a98269670e135",
+        "android_client_info": {
+          "package_name": "com.example.supabaseapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBfArWG6dvPC8K7qAe49ocXgSsIHz97P4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831204462064:android:bd08a751cbd70bbf70e135",
+        "android_client_info": {
+          "package_name": "com.example.testzxingapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBfArWG6dvPC8K7qAe49ocXgSsIHz97P4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
